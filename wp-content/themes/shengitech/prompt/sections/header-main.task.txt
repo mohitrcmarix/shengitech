@@ -1,0 +1,134 @@
+COMPONENT: Main Header
+USAGE: Global (All Pages)
+
+OBJECTIVE:
+Convert the provided static HTML header into a dynamic WordPress header
+using WordPress core features and ACF where required.
+The main navigation menu is already created in WordPress with the name "Primary".
+
+HTML SOURCE:
+ <header class="header-section">
+      <div class="navbar">
+        <a href="index.html" class="logo">
+          <img src="assets/images/sh-engitech-logo.svg"
+            alt="SH Engitech Pvt. Ltd." />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <div class="dropdown" aria-haspopup="true">
+            <a href="#" class="dropbtn" aria-expanded="false">Who
+              we are</a>
+            <picture class="sub-nav-icon">
+              <svg width="16" height="8" viewBox="0 0 16 8" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M0.180571 0.26192C0.450138 -0.0525743 0.923613 -0.0889955 1.23811 0.180571L7.75001 5.76221L14.2619 0.180572C14.5764 -0.0889949 15.0499 -0.0525737 15.3195 0.261921C15.589 0.576415 15.5526 1.04989 15.2381 1.31946L8.23811 7.31946C7.95724 7.5602 7.54279 7.5602 7.26192 7.31946L0.26192 1.31946C-0.0525743 1.04989 -0.0889955 0.576414 0.180571 0.26192Z"
+                  fill="black" />
+              </svg>
+            </picture>
+            <div class="dropdown-content dropdown-simple">
+              <a href="about.html">About us</a>
+              <a href="#">News & Achievements</a>
+              <a href="#">Infrastructure</a>
+            </div>
+          </div>
+          <div class="dropdown" aria-haspopup="true">
+            <a href="#" class="dropbtn" aria-expanded="false">Services</a>
+            <picture class="sub-nav-icon">
+              <svg width="16" height="8" viewBox="0 0 16 8" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M0.180571 0.26192C0.450138 -0.0525743 0.923613 -0.0889955 1.23811 0.180571L7.75001 5.76221L14.2619 0.180572C14.5764 -0.0889949 15.0499 -0.0525737 15.3195 0.261921C15.589 0.576415 15.5526 1.04989 15.2381 1.31946L8.23811 7.31946C7.95724 7.5602 7.54279 7.5602 7.26192 7.31946L0.26192 1.31946C-0.0525743 1.04989 -0.0889955 0.576414 0.180571 0.26192Z"
+                  fill="black" />
+              </svg>
+            </picture>
+            <div class="dropdown-content">
+              <div class="dropdown-item">
+                <a href="#" class="submenu-link" aria-haspopup="true"
+                  aria-expanded="false">Turnkey Projects Division</a>
+                <picture class="drop-icon"><img
+                    src="assets/images/down-arrow.svg" alt="down" height="8"
+                    width="16"></picture>
+                <div class="sub-dropdown">
+                  <a href="#">Scrubbing Systems</a>
+                  <a href="#">Distillation Column</a>
+                  <a href="#">Acid Fumes Recovery Plants</a>
+                  <a href="#">Bromine Recovery Systems</a>
+                  <a href="#">Separation Technologies</a>
+                  <a href="#">Solvent Recovery Systems Technologies</a>
+                </div>
+              </div>
+              <a href="#">Mass Transfer Products Division</a>
+              <a href="#">Process Equipment Division</a>
+              <a href="#">GRP Piping Division</a>
+              <a href="#">Water Treatment Equipment Division</a>
+              <a href="#">Services Division</a>
+            </div>
+          </div>
+
+          <a href="blog.html">Blog</a>
+          <a href="#">Case Study</a>
+          <a href="#">Corporate Profile</a>
+          <a href="#">Career</a>
+          <a href="contact-us.html" class="contact-btn">Contact Us</a>
+        </nav>
+        <a href="contact-us.html" class="contact-btn">Contact Us</a>
+        <!-- Hamburger for mobile -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+SCOPE:
+- Header should be global and loaded on all pages
+- Navigation must be managed via WordPress Menu system
+- Existing HTML structure must be preserved
+
+RULES:
+1. Do NOT change the HTML structure.
+2. Do NOT rename or remove any existing CSS classes or IDs.
+3. Replace static navigation links with WordPress dynamic menu output.
+4. Use the existing WordPress menu named "Primary".
+5. Use clean, minimal PHP and follow WordPress coding standards.
+6. Escape outputs properly where applicable.
+7. No page builders, no AJAX.
+
+HEADER FUNCTIONAL REQUIREMENTS:
+- Logo should be dynamic and manageable
+- Navigation menu should support:
+  - Dropdown menus
+  - Multi-level submenus
+- Active menu state should work automatically
+- Mobile hamburger markup should remain unchanged
+- "Contact Us" button should remain visible in desktop and mobile views
+
+ACF REQUIREMENTS:
+- Use ACF only where WordPress core does not suffice
+- Logo image should be manageable via ACF (global setting)
+- Optional fields for:
+  - Header CTA label
+  - Header CTA URL
+
+MENU REQUIREMENTS:
+- Use WordPress Menu API
+- Menu name: Primary
+- Menu location should be registered for the header
+- Menu output should map correctly to existing HTML structure
+- Dropdown and sub-dropdown hierarchy must match the menu structure
+
+DELIVERABLES:
+1. WordPress-ready header implementation
+2. Menu integration using "Primary"
+3. ACF field list (only if required)
+4. Clear instructions on where the header is included (header.php)
+
+SUCCESS CRITERIA:
+- Header displays consistently across all pages
+- Menu items are manageable from WordPress admin
+- Dropdown and multi-level menus function correctly
+- No duplicated header code
+- Styling and layout remain unchanged

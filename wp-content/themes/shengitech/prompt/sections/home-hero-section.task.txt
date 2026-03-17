@@ -1,0 +1,54 @@
+COMPONENT: Inner Banner Section (Conditional)
+USAGE: Available on all pages (optional display per page)
+
+OBJECTIVE:
+Convert the inner banner HTML into a reusable WordPress component using ACF,
+with a per-page option to enable or disable its display.
+
+HTML SOURCE:
+<section class="inner-common-banner" style="background: url(assets/images/innver-banner.webp) no-repeat;">
+  <div class="container">
+    <h1 class="banner-title">About Us</h1>
+  </div>
+</section>
+
+SCOPE:
+- The banner should be reusable across all pages
+- The banner should display ONLY if enabled for that page
+
+RULES:
+1. Do NOT change the HTML structure.
+2. Do NOT modify or remove existing CSS classes or IDs.
+3. Convert only static content into ACF fields.
+4. Follow WordPress coding standards.
+5. Use clean and minimal PHP.
+6. Escape all outputs properly.
+7. No page builders, no AJAX.
+
+ACF REQUIREMENTS:
+- A page-level toggle to show or hide the banner
+- Page-level field for banner title
+- Global or page-level field for banner background image
+- Use meaningful, consistent field names
+- Image field return type: array
+
+EXPECTED ACF STRUCTURE:
+Page Level:
+- Toggle field to enable/disable banner display
+- Banner title field
+
+Global / Shared:
+- Banner background image field
+
+DELIVERABLES:
+1. ACF field list with clear separation (global vs page)
+2. Conditional logic for rendering the banner
+3. Reusable banner component
+4. Clear instructions on how to include the component in templates
+
+SUCCESS CRITERIA:
+- Banner is hidden by default unless enabled
+- Banner can be enabled per page
+- Background image is consistent across pages
+- Banner title is customizable per page
+- No duplicated HTML or logic

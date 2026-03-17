@@ -1,0 +1,4 @@
+[2025-07-09 12:01:08 : INFO] - Cache for URL: https://shengitech.com/?p=6780 has been purged, triggered by action: save_post 
+[2025-07-09 12:01:08 : INFO] - Cache for previous post (with URL: https://shengitech.com/blogs/grp-tanks/the-ultimate-guide-to-grp-tanks-benefits-applications-and-maintenance/) adjacent to post with id: 6780 has been purged, triggered by action: save_post 
+[2025-07-09 12:01:08 : INFO] - Cache for all archives page associated with post_type: post and Title: "Auto Draft" have been purged, triggered by action: save_post 
+[2025-07-11 12:27:50 : INFO] - Pruning the Cache log file 

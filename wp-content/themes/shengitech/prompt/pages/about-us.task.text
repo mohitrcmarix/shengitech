@@ -1,0 +1,652 @@
+PAGE NAME: About Us
+TEMPLATE FILE: about-us.php
+PAGE TYPE: Static Page (ACF-driven)
+
+OBJECTIVE:
+Convert the provided About Us HTML page into a fully dynamic WordPress page
+using reusable components (header, footer, common sections) and ACF for
+page-specific content management.
+
+GLOBAL COMPONENTS TO USE:
+- Dynamic Header (already defined)
+- Dynamic Footer (already defined)
+- Inner Common Banner Section (conditional)
+- Common Green Section (conditional)
+
+PAGE STRUCTURE RULES:
+1. Do NOT change the HTML structure.
+2. Do NOT remove or rename any existing CSS classes or IDs.
+3. Use reusable template parts for common sections.
+4. Convert only static content into dynamic fields.
+5. Follow WordPress coding standards.
+6. Escape all outputs properly.
+7. No page builders, no AJAX.
+
+SECTIONS INCLUDED ON THIS PAGE:
+
+1. HEADER
+- Use global dynamic header component
+- No page-level customization required
+
+2. INNER BANNER SECTION (Reusable / Conditional)
+- Use common inner banner component
+- Display controlled at page level
+- Banner title should be page-specific
+- Background image should follow global settings
+
+3. COMMON GREEN SECTION (Reusable / Conditional)
+- Use common green section component
+- Display controlled at page level
+- Section title and content editable from page
+- Content should support rich text (multiple paragraphs)
+
+4. OUR CLIENTS SECTION
+OBJECTIVE:
+- Make client logos manageable from admin
+ACF REQUIREMENTS:
+- Page-level toggle to show/hide section
+- Section title
+- Subtitle
+- Repeater field for client logos (image only)
+
+5. MANAGING DIRECTOR MESSAGE SECTION
+OBJECTIVE:
+- Make director information editable
+ACF REQUIREMENTS:
+- Page-level toggle to show/hide section
+- Director image
+- Content field for message (WYSIWYG)
+- Director name / designation
+
+6. MISSION / VISION / VALUE SECTION
+OBJECTIVE:
+- Convert static boxes into dynamic content
+ACF REQUIREMENTS:
+- Page-level toggle to show/hide section
+- Repeater field for boxes:
+  - Icon image
+  - Title
+  - Description text
+
+7. OUR TEAM SECTION
+OBJECTIVE:
+- Make team members manageable from admin
+ACF REQUIREMENTS:
+- Page-level toggle to show/hide section
+- Section title
+- Repeater field for team members:
+  - Member image
+  - Name
+  - Designation
+  - LinkedIn URL
+  - Email URL
+
+8. TRUST & TRANSPARENCY SECTION
+OBJECTIVE:
+- Convert static values into dynamic repeatable items
+ACF REQUIREMENTS:
+- Page-level toggle to show/hide section
+- Section title
+- Repeater field:
+  - Icon image
+  - Title
+  - Description
+
+9. TEXT MARQUEE SECTION
+OBJECTIVE:
+- Make marquee text editable
+ACF REQUIREMENTS:
+- Page-level toggle to show/hide section
+- Repeater field for marquee items (text only)
+
+10. FOOTER
+- Use global dynamic footer component
+- No page-level customization required
+
+DELIVERABLES:
+1. about-us.php WordPress template
+2. Integration of reusable components
+3. Page-level ACF field structure (high-level)
+4. Conditional rendering for each section
+5. Clean and maintainable template structure
+
+SUCCESS CRITERIA:
+- Page layout matches provided HTML exactly
+- All content is editable from WordPress admin
+- Common sections are reused, not duplicated
+- Each section can be enabled or disabled per page
+- Header and footer load globally without duplication
+
+
+HTML :
+
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <title>SH-Engitech - About Us</title>
+    <!--  Favicon Icon  -->
+    <link rel="shortcut icon" href="assets/images/favicon.icon"
+      type="image/x-icon" />
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link rel="apple-touch-icon" sizes="180x180"
+      href="assets/images/favicon.icon" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <link rel="icon" type="image/png" sizes="32x32"
+      href="assets/images/favicon.icon" />
+    <link rel="icon" type="image/png" sizes="16x16"
+      href="assets/images/favicon.icon" />
+
+   <!-- Bootstrap CSS (note rel attribute) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+  <!-- bootstrap-select CSS (must come after bootstrap css) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/css/bootstrap-select.min.css">
+
+  <!-- Swiper slider -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"/>
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="assets/css/scss/style.css" />
+  </head>
+
+  <body>
+
+    <!-- Header -->
+    <header class="header-section">
+      <div class="navbar">
+        <a href="index.html" class="logo">
+          <img src="assets/images/sh-engitech-logo.svg"
+            alt="SH Engitech Pvt. Ltd." />
+        </a>
+
+        <nav class="nav-links" id="navLinks">
+          <a href="index.html" class="active">Home</a>
+          <div class="dropdown" aria-haspopup="true">
+            <a href="#" class="dropbtn" aria-expanded="false">Who
+              we are</a>
+            <picture class="sub-nav-icon">
+              <svg width="16" height="8" viewBox="0 0 16 8" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M0.180571 0.26192C0.450138 -0.0525743 0.923613 -0.0889955 1.23811 0.180571L7.75001 5.76221L14.2619 0.180572C14.5764 -0.0889949 15.0499 -0.0525737 15.3195 0.261921C15.589 0.576415 15.5526 1.04989 15.2381 1.31946L8.23811 7.31946C7.95724 7.5602 7.54279 7.5602 7.26192 7.31946L0.26192 1.31946C-0.0525743 1.04989 -0.0889955 0.576414 0.180571 0.26192Z"
+                  fill="black" />
+              </svg>
+            </picture>
+            <div class="dropdown-content dropdown-simple">
+              <a href="about.html">About us</a>
+              <a href="#">News & Achievements</a>
+              <a href="#">Infrastructure</a>
+            </div>
+          </div>
+          <div class="dropdown" aria-haspopup="true">
+            <a href="#" class="dropbtn" aria-expanded="false">Services</a>
+            <picture class="sub-nav-icon">
+              <svg width="16" height="8" viewBox="0 0 16 8" fill="none"
+                xmlns="http://www.w3.org/2000/svg">
+                <path fill-rule="evenodd" clip-rule="evenodd"
+                  d="M0.180571 0.26192C0.450138 -0.0525743 0.923613 -0.0889955 1.23811 0.180571L7.75001 5.76221L14.2619 0.180572C14.5764 -0.0889949 15.0499 -0.0525737 15.3195 0.261921C15.589 0.576415 15.5526 1.04989 15.2381 1.31946L8.23811 7.31946C7.95724 7.5602 7.54279 7.5602 7.26192 7.31946L0.26192 1.31946C-0.0525743 1.04989 -0.0889955 0.576414 0.180571 0.26192Z"
+                  fill="black" />
+              </svg>
+            </picture>
+            <div class="dropdown-content">
+              <div class="dropdown-item">
+                <a href="#" class="submenu-link" aria-haspopup="true"
+                  aria-expanded="false">Turnkey Projects Division</a>
+                <picture class="drop-icon"><img
+                    src="assets/images/down-arrow.svg" alt="down" height="8"
+                    width="16"></picture>
+                <div class="sub-dropdown">
+                  <a href="#">Scrubbing Systems</a>
+                  <a href="#">Distillation Column</a>
+                  <a href="#">Acid Fumes Recovery Plants</a>
+                  <a href="#">Bromine Recovery Systems</a>
+                  <a href="#">Separation Technologies</a>
+                  <a href="#">Solvent Recovery Systems Technologies</a>
+                </div>
+              </div>
+              <a href="#">Mass Transfer Products Division</a>
+              <a href="#">Process Equipment Division</a>
+              <a href="#">GRP Piping Division</a>
+              <a href="#">Water Treatment Equipment Division</a>
+              <a href="#">Services Division</a>
+            </div>
+          </div>
+
+          <a href="blog.html">Blog</a>
+          <a href="#">Case Study</a>
+          <a href="#">Corporate Profile</a>
+          <a href="#">Career</a>
+          <a href="contact-us.html" class="contact-btn">Contact Us</a>
+        </nav>
+        <a href="contact-us.html" class="contact-btn">Contact Us</a>
+        <!-- Hamburger for mobile -->
+        <div class="hamburger" id="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Inner banner section -->
+    <section class="inner-common-banner" style="background: url(assets/images/innver-banner.webp) no-repeat;">
+      <div class="container">
+        <h1 class="banner-title">About Us</h1>
+      </div>
+    </section>
+
+    <!-- Common Green section -->
+    <section class="common-green-section py-60">
+      <div class="container">
+        <div class="green-content">
+          <h2 class="section-title">Expertise and ISO Certified and Other
+            Achievements</h2>
+          <div class="cms-content">
+            <p>Welcome to SH Engitech Pvt Ltd, where a passion for engineering
+              excellence and decades of experience collide. We have been
+              assisting businesses worldwide since 1989 in resolving difficult
+              problems in mass transfer, distillation, and chemical processes.
+              What started as a tiny Mumbai workshop has expanded into a
+              reputable manufacturing partner for businesses looking for durable
+              and dependable equipment.</p>
+            <p>Using cutting-edge thermoplastic and composite materials to
+              create corrosion-resistant systems is our strength. Every solution
+              we develop, whether it be a gas scrubber, HCl absorption unit, or
+              bromine recovery system, is made to function well under trying
+              circumstances and produce reliable outcomes.</p>
+            <p>We take great pride in our ISO 9001, ISO 14001, and ISO 45001
+              certifications. These demonstrate our strong dedication to
+              workplace safety, environmental preservation, and quality at every
+              stage of our business, from design to post-purchase support.</p>
+            <p>Our track record speaks for itself, as we have supplied over 5000
+              equipment units and finished over 500 turnkey projects worldwide.
+              Every system we provide is the result of a team that is committed
+              to doing things correctly, paying close attention to every little
+              detail, and always asking how we can get better.</p>
+            <p>We at SH Engitech do more than just construct machinery. We are
+              fostering collaborations, trust, and creative solutions that
+              enable industries to confidently advance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Clients section -->
+    <section class="our-clients-section py-60">
+      <div class="container">
+        <div class="title-wrap">
+          <h2 class="section-title">Our Clients</h2>
+          <p class="sub-title">Building Success Together with Our Clients</p>
+        </div>
+        <div class="swiper logo-swiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="assets/images/logo-1.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-2.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-3.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-4.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-5.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-6.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-7.webp" alt="Client Logo">
+            </div>
+            <div class="swiper-slide">
+              <img src="assets/images/logo-8.webp" alt="Client Logo">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Manageing direction section -->
+    <section class="manageing-driector-section py-60">
+      <div class="container">
+        <div class="title-wrap">
+          <h2 class="section-title">A message from our Managing Director</h2>
+        </div>
+        <div class="manageing-driector-wrap">
+          <div class="driector-img">
+            <img src="assets/images/director-img.webp" alt="Managing Director"
+              height="495" width="548">
+          </div>
+          <div class="driector-info">
+            <p>When I think back to the Shepl track, anchored in the principles
+              that led Shepl for more than thirty years, I'm incredibly proud.
+              Our mission has always been defined by our dedication to adding
+              values ​​to our country, which has corrected us from the
+              beginning.</p>
+            <p>Currently, the SHEPL is one of the atmosphere that offers
+              corrosive applications, environmental protection equipment and
+              state -Art -art solutions on air pollution control systems. You,
+              our funded partners, customers and colleagues have shown
+              irreversible support and responsibilities, without this
+              performance not being possible.</p>
+            <p>When we look at the future, our goal is still the same to support
+              the prosperity of our nation. When we work towards national and
+              international goals, we are committed to promoting the economy and
+              creating employment opportunities. Your trust in us gives us a
+              driving force to achieve even more success. We really appreciate
+              your ongoing relationship and trust because we move together.</p>
+            <h5>FB Singh - Chairman</h5>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission Vission Section -->
+    <section class="mission-vission-section py-60">
+      <div class="container">
+        <div class="mission-vission-wrap">
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img src="assets/images/vission.svg"
+                alt="vission" height="64" width="64"></picture>
+            <h3 class="vmv-tile">Our Vision</h3>
+            <p>"Our Mission is to continuously innovate and provide the best turnkey and environmentally sustainable solutions in the markets we serve. We deliver the highest quality standards and ensure customer satisfaction throughout the lifecycle of product & services."</p>
+          </div>
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img src="assets/images/mission.svg"
+                alt="mission" height="64" width="64"></picture>
+            <h3 class="vmv-tile">Our Mission</h3>
+            <p>"To be recognized as a reliable supplier of turnkey solutions in air pollution control systems, corrosive applications, and environmental protection equipment."</p>
+          </div>
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img src="assets/images/value.svg"
+                alt="value" height="64" width="64"></picture>
+            <h3 class="vmv-tile">Our Value</h3>
+            <p>"Produce and use high-quality components and raw materials."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Team Section -->
+
+    <section class="our-team-section py-60">
+      <div class="container">
+        <div class="title-wrap">
+          <h2 class="section-title">Get to Know Our Team</h2>
+        </div>
+        <div class="our-team-wrap">
+          <div class="team-box">
+            <picture class="team-img"><img src="assets/images/team-img-1.webp"
+                alt="Team Member" height="386" width="300"></picture>
+            <div class="team-info">
+              <h3>Hitendra Singh</h3>
+              <div class="profile-wrap">
+                Director - Operations
+                <div class="profile-link">
+                  <a href="#"><img src="assets/images/in-icon.svg" alt="in-icon"
+                      height="14" width="14"></a>
+                  <a href="#"><img src="assets/images/mail-icon.svg"
+                      alt="mail-icon" height="14" width="14"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="team-box">
+            <picture class="team-img"><img src="assets/images/team-img-1.webp"
+                alt="Team Member" height="386" width="300"></picture>
+            <div class="team-info">
+              <h3>Hitendra Singh</h3>
+              <div class="profile-wrap">
+                Director - Operations
+                <div class="profile-link">
+                  <a href="#"><img src="assets/images/in-icon.svg" alt="in-icon"
+                      height="14" width="14"></a>
+                  <a href="#"><img src="assets/images/mail-icon.svg"
+                      alt="mail-icon" height="14" width="14"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="team-box">
+            <picture class="team-img"><img src="assets/images/team-img-1.webp"
+                alt="Team Member" height="386" width="300"></picture>
+            <div class="team-info">
+              <h3>Hitendra Singh</h3>
+              <div class="profile-wrap">
+                Director - Operations
+                <div class="profile-link">
+                  <a href="#"><img src="assets/images/in-icon.svg" alt="in-icon"
+                      height="14" width="14"></a>
+                  <a href="#"><img src="assets/images/mail-icon.svg"
+                      alt="mail-icon" height="14" width="14"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="team-box">
+            <picture class="team-img"><img src="assets/images/team-img-1.webp"
+                alt="Team Member" height="386" width="300"></picture>
+            <div class="team-info">
+              <h3>Hitendra Singh</h3>
+              <div class="profile-wrap">
+                Director - Operations
+                <div class="profile-link">
+                  <a href="#"><img src="assets/images/in-icon.svg" alt="in-icon"
+                      height="14" width="14"></a>
+                  <a href="#"><img src="assets/images/mail-icon.svg"
+                      alt="mail-icon" height="14" width="14"></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust and Transparency Section -->
+    <section class="mission-vission-section py-60">
+      <div class="container">
+        <div class="title-wrap">
+          <h2 class="section-title">Our Promise of Trust and Transparency</h2>
+        </div>
+        <div class="mission-vission-wrap">
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img
+                src="assets/images/collaboration-icon.svg" alt="collaboration"
+                height="64" width="64"></picture>
+            <h3 class="vmv-tile">Collaboration</h3>
+            <p>Collaboration is the process of two or more people or
+              organizations working together to complete a task or achieve a
+              goal.</p>
+          </div>
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img
+                src="assets/images/transparency-icon.svg" alt="transparency"
+                height="64" width="64"></picture>
+            <h3 class="vmv-tile">Transparency</h3>
+            <p>Transparency, as used in science is operating in such a way that
+              it is easy for others to see what actions are performed.</p>
+          </div>
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img src="assets/images/turst-icon.svg"
+                alt="turst" height="64" width="64"></picture>
+            <h3 class="vmv-tile">Trust</h3>
+            <p>Trust will help us foster a positive and productive environment
+              that delivers value to our users and customers.</p>
+          </div>
+          <div class="vmv-box">
+            <picture class="vmv-icon"><img src="assets/images/integrity.svg"
+                alt="integrity" height="64" width="64"></picture>
+            <h3 class="vmv-tile">Integrity</h3>
+            <p>Integrity is the practice of showing a consistent and
+              uncompromising adherence to strong moral and ethical
+              experience.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Text marquee section -->
+    <section class="text-marquee-section">
+      <div class="marquee-track">
+        <ul>
+          <li>Turnkey Project Solution</li>
+          <li>Mass Transfer Division</li>
+          <li>Process Equipments</li>
+          <li>GRP Piping Division</li>
+          <li>Water Treatment Equipment Division</li>
+          <li>Services Division</li>
+        </ul>
+        <ul>
+          <li>Turnkey Project Solution</li>
+          <li>Mass Transfer Division</li>
+          <li>Process Equipments</li>
+          <li>GRP Piping Division</li>
+          <li>Water Treatment Equipment Division</li>
+          <li>Services Division</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Footer section -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo-section">
+                    <a href="index.html" class="footer-logo">
+                        <picture class="footer-logo-pic">
+                            <img src="assets/images/footer-logo.svg" alt="footer-logo" width="246" height="140">
+                        </picture>
+                    </a>
+                    <h4>Follow Us</h4>
+                    <ul class="footer-social-links">
+                        <li class="social-link-item">
+                            <a href="#" class="f-social-link">
+                                <picture class="f-social-icon">
+                                    <img src="assets/images/f-icon-linkdin.svg" alt="linkdin icon" height="24" width="24">
+                                </picture>
+                            </a>
+                        </li>
+                        <li class="social-link-item">
+                            <a href="#" class="f-social-link">
+                                <picture class="f-social-icon">
+                                    <img src="assets/images/f-icon-inst.svg" alt="instagram icon" height="27" width="27">
+                                </picture>
+                            </a>
+                        </li>
+                        <li class="social-link-item">
+                            <a href="#" class="f-social-link">
+                                <picture class="f-social-icon">
+                                    <img src="assets/images/f-icon-facebook.svg" alt="facebook icon" height="27" width="27">
+                                </picture>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-menu-wrap f-col1">
+                    <h3 class="f-menu-title">Quick Links</h3>
+
+                    <ul class="f-menu-list">
+                        <li class="f-menu-item">
+                            <a href="index.html" class="f-menu-link">Home</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="about.html" class="f-menu-link">About Us</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="blog.html" class="f-menu-link">Blog</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="contact-us.html" class="f-menu-link">Contact Us</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="privacy-policy.html" class="f-menu-link">Privacy Policy</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="terms-and-condition.html" class="f-menu-link">Terms & Conditions</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-menu-wrap f-col2">
+                    <h3 class="f-menu-title">Services</h3>
+
+                    <ul class="f-menu-list">
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Turnkey Projects Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Mass Transfer Products Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Process Equipment Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">GRP Piping Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Water Treatment Equipment Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Services Division</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-menu-wrap f-col2">
+                    <h3 class="f-menu-title">Contact</h3>
+
+                    <ul class="f-menu-list f-contact-list">
+                        <li class="f-menu-item contact-no-item">
+                            <picture class="f-contact-icon">
+                                <img src="assets/images/f-icon-phone.svg" alt="icon-phone" width="36" height="36">
+                            </picture>
+                            <div class="contact-no-wrap">
+                                <a href="tel:+91-903379 8866" class="f-menu-link">+91-903379 8866</a>
+                                <a href="tel:+91-903379 8866" class="f-menu-link">+91-903379 8877</a>
+                            </div>
+                        </li>
+                        <li class="f-menu-item">
+                            <picture class="f-contact-icon">
+                                <img src="assets/images/f-icon-email.svg" alt="icon-email" width="36" height="36">
+                            </picture>
+                            <a href="mailto:sales@shengitech.com" class="f-menu-link">sales@shengitech.com</a>
+                        </li>
+                        <li class="f-menu-item contact-no-item">
+                            <picture class="f-contact-icon">
+                                <img src="assets/images/f-icon-map-point.svg" alt="icon-location" width="36" height="36">
+                            </picture>
+                            Plot No: 278,279,285,286, 291,292,293,294,298,299,300,301, Radha Madhav Eco Industrial Park, NH 56, Vapi, Dist. Valsad-396191, Gujarat, India.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright-strip">
+                <p>&copy; 2025 All Rights Reserved  | SH Engitech</p>
+            </div>
+        </div>
+    </footer>
+
+ <!-- jQuery (required by bootstrap-select) -->
+  <script src="assets/js/jquery.min.js"></script>
+
+  <!-- Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- bootstrap-select JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap-select@1.14.0-beta3/dist/js/bootstrap-select.min.js"></script>
+
+  <!-- Swiper -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+
+  <!-- lazysizes (optional) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js" integrity="sha512-q583ppKrCRc7N5O0n2nzUiJ+suUv7Et1JGels4bXOaMFQcamPk9HjdUknZuuFjBNs7tsMuadge5k9RzdmO+1GQ==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+
+  <!-- Custom JS -->
+  <script src="assets/js/custom.js"></script>
+  </body>
+
+</html>

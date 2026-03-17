@@ -1,0 +1,36 @@
+[05-Jan-2026 06:48:46 UTC] PHP Fatal error:  Uncaught TypeError: ltrim(): Argument #1 ($string) must be of type string, array given in /var/www/html/shengitech/wp-includes/formatting.php:4496
+Stack trace:
+#0 /var/www/html/shengitech/wp-includes/formatting.php(4496): ltrim()
+#1 /var/www/html/shengitech/wp-content/themes/shengitech/templates/home.php(237): esc_url()
+#2 /var/www/html/shengitech/wp-includes/template-loader.php(125): include('...')
+#3 /var/www/html/shengitech/wp-blog-header.php(19): require_once('...')
+#4 /var/www/html/shengitech/index.php(17): require('...')
+#5 {main}
+  thrown in /var/www/html/shengitech/wp-includes/formatting.php on line 4496
+[05-Jan-2026 06:48:48 UTC] PHP Fatal error:  Uncaught TypeError: ltrim(): Argument #1 ($string) must be of type string, array given in /var/www/html/shengitech/wp-includes/formatting.php:4496
+Stack trace:
+#0 /var/www/html/shengitech/wp-includes/formatting.php(4496): ltrim()
+#1 /var/www/html/shengitech/wp-content/themes/shengitech/templates/home.php(237): esc_url()
+#2 /var/www/html/shengitech/wp-includes/template-loader.php(125): include('...')
+#3 /var/www/html/shengitech/wp-blog-header.php(19): require_once('...')
+#4 /var/www/html/shengitech/index.php(17): require('...')
+#5 {main}
+  thrown in /var/www/html/shengitech/wp-includes/formatting.php on line 4496
+[05-Jan-2026 06:49:06 UTC] PHP Fatal error:  Uncaught TypeError: ltrim(): Argument #1 ($string) must be of type string, array given in /var/www/html/shengitech/wp-includes/formatting.php:4496
+Stack trace:
+#0 /var/www/html/shengitech/wp-includes/formatting.php(4496): ltrim()
+#1 /var/www/html/shengitech/wp-content/themes/shengitech/templates/home.php(237): esc_url()
+#2 /var/www/html/shengitech/wp-includes/template-loader.php(125): include('...')
+#3 /var/www/html/shengitech/wp-blog-header.php(19): require_once('...')
+#4 /var/www/html/shengitech/index.php(17): require('...')
+#5 {main}
+  thrown in /var/www/html/shengitech/wp-includes/formatting.php on line 4496
+[05-Jan-2026 06:49:09 UTC] PHP Fatal error:  Uncaught TypeError: ltrim(): Argument #1 ($string) must be of type string, array given in /var/www/html/shengitech/wp-includes/formatting.php:4496
+Stack trace:
+#0 /var/www/html/shengitech/wp-includes/formatting.php(4496): ltrim()
+#1 /var/www/html/shengitech/wp-content/themes/shengitech/templates/home.php(237): esc_url()
+#2 /var/www/html/shengitech/wp-includes/template-loader.php(125): include('...')
+#3 /var/www/html/shengitech/wp-blog-header.php(19): require_once('...')
+#4 /var/www/html/shengitech/index.php(17): require('...')
+#5 {main}
+  thrown in /var/www/html/shengitech/wp-includes/formatting.php on line 4496

@@ -1,0 +1,50 @@
+
+---Downloaded files---
+The import files for: Demo Import were successfully downloaded!
+Initial max execution time = 120
+Files info:
+Site URL = https://she.vikconconsulting.in
+Data file = /home/u876635549/domains/she.vikconconsulting.in/public_html/wp-content/uploads/2023/03/demo-content-import-file_2023-03-02__07-33-18.xml
+Widget file = /home/u876635549/domains/she.vikconconsulting.in/public_html/wp-content/uploads/2023/03/demo-widgets-import-file_2023-03-02__07-33-18.json
+Customizer file = /home/u876635549/domains/she.vikconconsulting.in/public_html/wp-content/uploads/2023/03/demo-customizer-import-file_2023-03-02__07-33-18.dat
+Redux files:
+not defined!
+
+---Importing widgets---
+Sidebar Blog : 
+
+Search - No Title - Widget already exists
+Categories - Categories - Widget already exists
+Recent Posts Advanced - Recent Posts - Widget already exists
+Tag Cloud - Tags - Widget already exists
+Socials - Follow Us - Widget already exists
+Text - No Title - Widget already exists
+
+Sidebar Portfolio : 
+
+Recent Posts Advanced - Recent Posts - Widget already exists
+
+Sidebar Footer 1 : 
+
+Text - No Title - Widget already exists
+Socials - No Title - Widget already exists
+
+Sidebar Footer 2 : 
+
+Links - About Industry - Widget already exists
+
+Sidebar Footer 3 : 
+
+Links - Our Solutions - Widget already exists
+
+Sidebar Footer 4 : 
+
+Information - Contact Us - Widget already exists
+
+
+
+---Importing customizer settings---
+Customizer settings import finished!
+
+---ocdi/after_import---
+

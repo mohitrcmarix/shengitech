@@ -1,0 +1,70 @@
+[2025-10-11 12:02:40 : INFO] - Re_Smush_It_Task with attachment ID : 6789, auto created on : October 11, 2025 12:02:40 
+[2025-10-11 12:14:39 : INFO] - A total of 1 tasks of type smush found and will be processed in this iteration 
+[2025-10-11 12:14:39 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2025-10-11 12:14:39 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2025-10-11 12:14:39 : INFO] - Processing task with ID : 36532, and type 'smush' 
+[2025-10-11 12:14:39 : INFO] - Re_Smush_It_Task with attachment ID : 6789, auto created on : October 11, 2025 12:02:40 
+[2025-10-11 12:14:39 : INFO] - File: Untitled-design.png, Compression quality: 60 
+[2025-10-11 12:14:41 : INFO] - Backing up the original image - 2025/10/Untitled-design-updraft-pre-smush-original.png 
+[2025-10-11 12:14:58 : INFO] - Successfully optimized the image - /home/xelw9orbbjs1/public_html/wp-content/uploads/2025/10/Untitled-design.png.The file was compressed from 180.56 KB to 69.97 KB, saving 61.25 percent, using WP-Optimize 
+[2025-10-11 12:14:58 : INFO] - Completed processing task with ID : 36532, and type 'smush' 
+[2025-10-11 12:14:58 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2025-10-11 12:14:58 : INFO] - Successfully processed the queue (smush). 1 tasks were processed out of 1. 
+[2025-10-11 12:14:58 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2025-10-11 12:14:58 : INFO] - Cleaning up tasks of type (smush). A total of 1 tasks will be deleted. 
+[2025-10-11 12:23:01 : INFO] - Re_Smush_It_Task with attachment ID : 6793, auto created on : October 11, 2025 12:23:01 
+[2025-10-11 12:25:55 : INFO] - A total of 1 tasks of type smush found and will be processed in this iteration 
+[2025-10-11 12:25:55 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2025-10-11 12:25:55 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2025-10-11 12:25:55 : INFO] - Processing task with ID : 36536, and type 'smush' 
+[2025-10-11 12:25:55 : INFO] - Re_Smush_It_Task with attachment ID : 6793, auto created on : October 11, 2025 12:23:01 
+[2025-10-11 12:25:55 : INFO] - File: SH-Engitech-IFAT-India-2025-Email-Signature-002.jpg, Compression quality: 60 
+[2025-10-11 12:25:57 : INFO] - Backing up the original image - 2025/10/SH-Engitech-IFAT-India-2025-Email-Signature-002-updraft-pre-smush-original.jpg 
+[2025-10-11 12:26:10 : INFO] - Successfully optimized the image - /home/xelw9orbbjs1/public_html/wp-content/uploads/2025/10/SH-Engitech-IFAT-India-2025-Email-Signature-002.jpg.The file was compressed from 61.61 KB to 30.60 KB, saving 50.32 percent, using WP-Optimize 
+[2025-10-11 12:26:10 : INFO] - Completed processing task with ID : 36536, and type 'smush' 
+[2025-10-11 12:26:10 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2025-10-11 12:26:10 : INFO] - Successfully processed the queue (smush). 1 tasks were processed out of 1. 
+[2025-10-11 12:26:10 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2025-10-11 12:26:10 : INFO] - Cleaning up tasks of type (smush). A total of 1 tasks will be deleted. 
+[2025-10-31 04:58:29 : INFO] - Re_Smush_It_Task with attachment ID : 6798, auto created on : October 31, 2025 04:58:29 
+[2025-10-31 04:59:12 : INFO] - Re_Smush_It_Task with attachment ID : 6799, auto created on : October 31, 2025 04:59:12 
+[2025-10-31 04:59:39 : INFO] - Re_Smush_It_Task with attachment ID : 6800, auto created on : October 31, 2025 04:59:39 
+[2025-10-31 05:03:33 : INFO] - A total of 3 tasks of type smush found and will be processed in this iteration 
+[2025-10-31 05:03:33 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2025-10-31 05:03:33 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2025-10-31 05:03:33 : INFO] - Processing task with ID : 39404, and type 'smush' 
+[2025-10-31 05:03:33 : INFO] - Re_Smush_It_Task with attachment ID : 6798, auto created on : October 31, 2025 04:58:29 
+[2025-10-31 05:03:33 : INFO] - File: dahej-Picsart-AiImageEnhancer.png, Compression quality: 60 
+[2025-10-31 05:03:39 : INFO] - Backing up the original image - 2025/10/dahej-Picsart-AiImageEnhancer-updraft-pre-smush-original.png 
+[2025-10-31 05:04:11 : INFO] - Successfully optimized the image - /home/xelw9orbbjs1/public_html/wp-content/uploads/2025/10/dahej-Picsart-AiImageEnhancer.png.The file was compressed from 640.36 KB to 211.81 KB, saving 66.92 percent, using WP-Optimize 
+[2025-10-31 05:04:11 : INFO] - Completed processing task with ID : 39404, and type 'smush' 
+[2025-10-31 05:04:11 : INFO] - Processing task with ID : 39405, and type 'smush' 
+[2025-10-31 05:04:11 : INFO] - Re_Smush_It_Task with attachment ID : 6799, auto created on : October 31, 2025 04:59:12 
+[2025-10-31 05:04:11 : INFO] - File: Production_marketing_banners_2456_89054_eng_W728-x-H90.png, Compression quality: 60 
+[2025-10-31 05:04:13 : INFO] - Backing up the original image - 2025/10/Production_marketing_banners_2456_89054_eng_W728-x-H90-updraft-pre-smush-original.png 
+[2025-10-31 05:04:22 : INFO] - Successfully optimized the image - /home/xelw9orbbjs1/public_html/wp-content/uploads/2025/10/Production_marketing_banners_2456_89054_eng_W728-x-H90.png.The file was compressed from 43.62 KB to 13.63 KB, saving 68.75 percent, using WP-Optimize 
+[2025-10-31 05:04:22 : INFO] - Completed processing task with ID : 39405, and type 'smush' 
+[2025-10-31 05:04:22 : INFO] - Processing task with ID : 39406, and type 'smush' 
+[2025-10-31 05:04:22 : INFO] - Re_Smush_It_Task with attachment ID : 6800, auto created on : October 31, 2025 04:59:39 
+[2025-10-31 05:04:22 : INFO] - File: Production_marketing_banners_2460_89054_eng_W415-x-H115.png, Compression quality: 60 
+[2025-10-31 05:04:24 : INFO] - Backing up the original image - 2025/10/Production_marketing_banners_2460_89054_eng_W415-x-H115-updraft-pre-smush-original.png 
+[2025-10-31 05:04:30 : INFO] - Successfully optimized the image - /home/xelw9orbbjs1/public_html/wp-content/uploads/2025/10/Production_marketing_banners_2460_89054_eng_W415-x-H115.png.The file was compressed from 38.26 KB to 12.59 KB, saving 67.1 percent, using WP-Optimize 
+[2025-10-31 05:04:30 : INFO] - Completed processing task with ID : 39406, and type 'smush' 
+[2025-10-31 05:04:30 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2025-10-31 05:04:30 : INFO] - Successfully processed the queue (smush). 3 tasks were processed out of 3. 
+[2025-10-31 05:04:30 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2025-10-31 05:04:30 : INFO] - Cleaning up tasks of type (smush). A total of 3 tasks will be deleted. 
+[2025-10-31 05:08:00 : INFO] - Re_Smush_It_Task with attachment ID : 6802, auto created on : October 31, 2025 05:08:00 
+[2025-10-31 05:15:20 : INFO] - A total of 1 tasks of type smush found and will be processed in this iteration 
+[2025-10-31 05:15:20 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2025-10-31 05:15:20 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2025-10-31 05:15:20 : INFO] - Processing task with ID : 39407, and type 'smush' 
+[2025-10-31 05:15:20 : INFO] - Re_Smush_It_Task with attachment ID : 6802, auto created on : October 31, 2025 05:08:00 
+[2025-10-31 05:15:20 : INFO] - File: India-Energy-week-email-banner.png, Compression quality: 60 
+[2025-10-31 05:15:22 : INFO] - Backing up the original image - 2025/10/India-Energy-week-email-banner-updraft-pre-smush-original.png 
+[2025-10-31 05:15:44 : INFO] - Successfully optimized the image - /home/xelw9orbbjs1/public_html/wp-content/uploads/2025/10/India-Energy-week-email-banner.png.The file was compressed from 210.01 KB to 59.84 KB, saving 71.51 percent, using WP-Optimize 
+[2025-10-31 05:15:44 : INFO] - Completed processing task with ID : 39407, and type 'smush' 
+[2025-10-31 05:15:44 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2025-10-31 05:15:44 : INFO] - Successfully processed the queue (smush). 1 tasks were processed out of 1. 
+[2025-10-31 05:15:44 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2025-10-31 05:15:44 : INFO] - Cleaning up tasks of type (smush). A total of 1 tasks will be deleted. 

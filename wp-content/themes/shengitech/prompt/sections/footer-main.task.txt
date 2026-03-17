@@ -1,0 +1,193 @@
+COMPONENT: Main Footer
+USAGE: Global (All Pages)
+
+OBJECTIVE:
+Convert the provided static HTML footer into a fully dynamic WordPress footer
+using WordPress menu system and ACF Options Page for global content management.
+
+HTML SOURCE:
+ <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="f-logo-section">
+                    <a href="index.html" class="footer-logo">
+                        <picture class="footer-logo-pic">
+                            <img src="assets/images/footer-logo.svg" alt="footer-logo" width="246" height="140">
+                        </picture>
+                    </a>
+                    <h4>Follow Us</h4>
+                    <ul class="footer-social-links">
+                        <li class="social-link-item">
+                            <a href="#" class="f-social-link">
+                                <picture class="f-social-icon">
+                                    <img src="assets/images/f-icon-linkdin.svg" alt="linkdin icon" height="24" width="24">
+                                </picture>
+                            </a>
+                        </li>
+                        <li class="social-link-item">
+                            <a href="#" class="f-social-link">
+                                <picture class="f-social-icon">
+                                    <img src="assets/images/f-icon-inst.svg" alt="instagram icon" height="27" width="27">
+                                </picture>
+                            </a>
+                        </li>
+                        <li class="social-link-item">
+                            <a href="#" class="f-social-link">
+                                <picture class="f-social-icon">
+                                    <img src="assets/images/f-icon-facebook.svg" alt="facebook icon" height="27" width="27">
+                                </picture>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-menu-wrap f-col1">
+                    <h3 class="f-menu-title">Quick Links</h3>
+
+                    <ul class="f-menu-list">
+                        <li class="f-menu-item">
+                            <a href="index.html" class="f-menu-link">Home</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="about.html" class="f-menu-link">About Us</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="blog.html" class="f-menu-link">Blog</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="contact-us.html" class="f-menu-link">Contact Us</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="privacy-policy.html" class="f-menu-link">Privacy Policy</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="terms-and-condition.html" class="f-menu-link">Terms & Conditions</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-menu-wrap f-col2">
+                    <h3 class="f-menu-title">Services</h3>
+
+                    <ul class="f-menu-list">
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Turnkey Projects Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Mass Transfer Products Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Process Equipment Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">GRP Piping Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Water Treatment Equipment Division</a>
+                        </li>
+                        <li class="f-menu-item">
+                            <a href="#" class="f-menu-link">Services Division</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-menu-wrap f-col2">
+                    <h3 class="f-menu-title">Contact</h3>
+
+                    <ul class="f-menu-list f-contact-list">
+                        <li class="f-menu-item contact-no-item">
+                            <picture class="f-contact-icon">
+                                <img src="assets/images/f-icon-phone.svg" alt="icon-phone" width="36" height="36">
+                            </picture>
+                            <div class="contact-no-wrap">
+                                <a href="tel:+91-903379 8866" class="f-menu-link">+91-903379 8866</a>
+                                <a href="tel:+91-903379 8866" class="f-menu-link">+91-903379 8877</a>
+                            </div>
+                        </li>
+                        <li class="f-menu-item">
+                            <picture class="f-contact-icon">
+                                <img src="assets/images/f-icon-email.svg" alt="icon-email" width="36" height="36">
+                            </picture>
+                            <a href="mailto:sales@shengitech.com" class="f-menu-link">sales@shengitech.com</a>
+                        </li>
+                        <li class="f-menu-item contact-no-item">
+                            <picture class="f-contact-icon">
+                                <img src="assets/images/f-icon-map-point.svg" alt="icon-location" width="36" height="36">
+                            </picture>
+                            Plot No: 278,279,285,286, 291,292,293,294,298,299,300,301, Radha Madhav Eco Industrial Park, NH 56, Vapi, Dist. Valsad-396191, Gujarat, India.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-copyright-strip">
+                <p>&copy; 2025 All Rights Reserved  | SH Engitech</p>
+            </div>
+        </div>
+    </footer>
+
+SCOPE:
+- Footer should be global and loaded on all pages
+- Footer menus must be manageable from WordPress admin
+- Footer static content must be converted into dynamic ACF fields
+- Existing HTML structure must be preserved
+
+RULES:
+1. Do NOT change the HTML structure.
+2. Do NOT rename or remove any existing CSS classes or IDs.
+3. Use WordPress Menu system for footer navigation.
+4. Use ACF Options Page for global footer content.
+5. Use clean, minimal PHP and follow WordPress coding standards.
+6. Escape all outputs properly.
+7. No page builders, no AJAX.
+
+MENU REQUIREMENTS:
+- Create and use the following WordPress menus:
+  1. Quick Menu
+  2. Services Menu
+- Menu items will be managed from WordPress admin.
+- Menu structure must map correctly to the existing HTML markup.
+- Menu locations must be registered for footer usage.
+
+ACF REQUIREMENTS (Options Page):
+Use a single Footer Options Page or grouped fields under a global Options Page.
+
+SOCIAL LINKS (Options Page):
+- Repeater field for social links
+- Each repeater item should include:
+  - Social icon image
+  - Social profile URL
+- Icons and URLs must be editable from admin
+- Section title "Follow Us" should be manageable if required
+
+CONTACT DETAILS (Options Page):
+- Phone numbers (multiple)
+- Email address
+- Physical address
+- Contact icons should be manageable if required
+- Support multiple phone numbers under one group
+
+FOOTER LOGO (Options Page):
+- Footer logo image
+- Logo link URL
+
+COPYRIGHT SECTION:
+- Copyright text should be dynamic
+- Year handling should be configurable or automatic
+
+EXPECTED ACF STRUCTURE:
+- Options Page:
+  - Footer Logo
+  - Social Links (Repeater)
+  - Contact Details (Group / Repeater)
+  - Copyright Text
+
+DELIVERABLES:
+1. WordPress-ready footer implementation
+2. Footer menu integration (Quick Menu & Services Menu)
+3. ACF field list for footer options
+4. Clear instructions on footer inclusion (footer.php)
+
+SUCCESS CRITERIA:
+- Footer displays consistently across all pages
+- Footer menus are editable from WordPress admin
+- Social links and icons are editable via ACF Options Page
+- Contact details are fully manageable from admin
+- No duplicated footer code
+- Layout and styling remain unchanged

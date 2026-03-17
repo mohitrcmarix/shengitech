@@ -1,0 +1,109 @@
+[
+  {
+    "key": "group_footer_settings",
+    "title": "Footer Settings",
+    "fields": [
+      {
+        "key": "field_footer_logo",
+        "label": "Footer Logo",
+        "name": "footer_logo",
+        "type": "image",
+        "return_format": "array",
+        "preview_size": "medium",
+        "library": "all"
+      },
+      {
+        "key": "field_social_links",
+        "label": "Social Links",
+        "name": "social_links",
+        "type": "repeater",
+        "layout": "row",
+        "button_label": "Add Social Link",
+        "sub_fields": [
+          {
+            "key": "field_social_url",
+            "label": "Social URL",
+            "name": "social_url",
+            "type": "url"
+          },
+          {
+            "key": "field_social_icon",
+            "label": "Social Icon",
+            "name": "social_icon",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "thumbnail",
+            "library": "all"
+          },
+          {
+            "key": "field_social_title",
+            "label": "Social Title",
+            "name": "social_title",
+            "type": "text"
+          }
+        ]
+      },
+      {
+        "key": "field_contact_details",
+        "label": "Contact Details",
+        "name": "contact_details",
+        "type": "repeater",
+        "layout": "row",
+        "button_label": "Add Contact",
+        "sub_fields": [
+          {
+            "key": "field_contact_type",
+            "label": "Contact Type",
+            "name": "contact_type",
+            "type": "text",
+            "instructions": "Example: phone, email, address"
+          },
+          {
+            "key": "field_contact_icon",
+            "label": "Contact Icon",
+            "name": "contact_icon",
+            "type": "image",
+            "return_format": "array",
+            "preview_size": "thumbnail",
+            "library": "all"
+          },
+          {
+            "key": "field_contact_value",
+            "label": "Contact Value",
+            "name": "contact_value",
+            "type": "textarea"
+          },
+          {
+            "key": "field_contact_link",
+            "label": "Contact Link",
+            "name": "contact_link",
+            "type": "url"
+          },
+          {
+            "key": "field_is_multi_contact",
+            "label": "Is Multiple Contact?",
+            "name": "is_multi_contact",
+            "type": "true_false",
+            "ui": 1,
+            "default_value": 0
+          }
+        ]
+      }
+    ],
+    "location": [
+      [
+        {
+          "param": "options_page",
+          "operator": "==",
+          "value": "acf-options"
+        }
+      ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "active": true
+  }
+]

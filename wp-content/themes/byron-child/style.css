@@ -1,0 +1,62 @@
+/**
+ * Theme Name: Byron Child
+ * Template: byron
+ * Version: 1.0
+ * Description: Construction Engineering and Architecture WordPress Theme
+ * Author: Ninzio
+ **/
+#Contact-Us-Form input{
+	width:100%
+}
+#Contact-Us-Form input[type="submit"] { 
+	width:34%
+}
+#Contact-Us-Form input:not([type=submit]):not([type=checkbox]):not([type=radio]):hover, #ApplyNowForm input:not([type=submit]):not([type=checkbox]):not([type=radio]):hover{
+	border-color:#333;
+}
+#Contact-Us-Form select#Industry:hover, #Contact-Us-Form select#InterestArea:hover{
+	border-color:#333;
+}
+#Contact-Us-Form.elementor-widget-uael-cf7-styler .uael-cf7-style .uael-cf7-select-custom:after{
+	display: none;
+}
+#main-content{
+	padding-bottom:0 !important;
+}
+/*mega menu titles*/
+.showbig span.quadmenu-item-content .quadmenu-text { font-weight:900; font-size:16px}
+/*from the customize*/
+.header-style-4 #site-header .wrap-inner {  background-color: #27b08f; }
+#footer-widgets .widget .widget-title{
+	color : #7A7A7A;
+}
+
+/* #bottom, #footer a, #footer li span, #footer i {color:white !important;}
+ */
+/* #footer-widgets .widget_information ul li {  border-bottom: 1px solid white; }
+.bottom-bar-inner-wrap { border-top:1px solid white;} */
+
+/*footer social*/
+#footer-widgets .widget.widget_socials .socials a, #footer-widgets .widget .widget-title { color:white !important;}
+
+/*footer menu*/
+#footer-widgets .widget .socials { margin-left:15% !important;}
+#footer-widgets .widget#widget_links-1 ul li { margin-left:15px;}
+
+
+
+/* Mobile-Tablet */
+@media only screen and (min-width: 768px) { 
+/*Footer margin */
+#footer-widgets .widget#widget_links-1 { margin-left:-15% !important; }
+#footer-widgets .widget#widget_links-2 { margin-left:15% !important;}
+}
+
+@media only screen and (max-width: 768px) 
+{
+	.mobile-button { right:32% !important; }
+	#site-logo-inner { max-width: 140px !important;}
+	h1.elementor-heading-title { font-size: 30px !important; }
+	.footer-grid.gutter-30 { margin-left:10% !important; }
+	#footer-widgets .widget#widget_links-1 { margin-left:0 !important;}
+}

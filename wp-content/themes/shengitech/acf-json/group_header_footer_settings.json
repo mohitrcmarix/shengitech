@@ -1,0 +1,127 @@
+{
+  "key": "group_footer_settings",
+  "title": "Footer Settings",
+  "fields": [
+    {
+      "key": "field_footer_logo",
+      "label": "Footer Logo",
+      "name": "footer_logo",
+      "type": "image",
+      "return_format": "array",
+      "preview_size": "medium"
+    },
+    {
+      "key": "field_footer_logo_url",
+      "label": "Footer Logo Link URL",
+      "name": "footer_logo_url",
+      "type": "url"
+    },
+    {
+      "key": "field_social_links",
+      "label": "Social Links",
+      "name": "social_links",
+      "type": "repeater",
+      "sub_fields": [
+        {
+          "key": "field_social_icon",
+          "label": "Social Icon",
+          "name": "social_icon",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "thumbnail"
+        },
+        {
+          "key": "field_social_url",
+          "label": "Social Profile URL",
+          "name": "social_url",
+          "type": "url"
+        },
+        {
+          "key": "field_social_label",
+          "label": "Social Label (for alt text)",
+          "name": "social_label",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "key": "field_contact_details",
+      "label": "Contact Details",
+      "name": "contact_details",
+      "type": "group",
+      "sub_fields": [
+        {
+          "key": "field_contact_phone_icon",
+          "label": "Phone Icon",
+          "name": "phone_icon",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "thumbnail"
+        },
+        {
+          "key": "field_contact_phone_numbers",
+          "label": "Phone Numbers",
+          "name": "phone_numbers",
+          "type": "repeater",
+          "sub_fields": [
+            {
+              "key": "field_phone_number",
+              "label": "Phone Number",
+              "name": "phone_number",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "key": "field_contact_email_icon",
+          "label": "Email Icon",
+          "name": "email_icon",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "thumbnail"
+        },
+        {
+          "key": "field_contact_email",
+          "label": "Email Address",
+          "name": "email",
+          "type": "email"
+        },
+        {
+          "key": "field_contact_address_icon",
+          "label": "Address Icon",
+          "name": "address_icon",
+          "type": "image",
+          "return_format": "array",
+          "preview_size": "thumbnail"
+        },
+        {
+          "key": "field_contact_address",
+          "label": "Physical Address",
+          "name": "address",
+          "type": "textarea"
+        }
+      ]
+    },
+    {
+      "key": "field_copyright_text",
+      "label": "Copyright Text",
+      "name": "copyright_text",
+      "type": "text",
+      "default_value": "© 2026 All Rights Reserved | SH Engitech"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "footer-settings"
+      }
+    ]
+  ],
+  "menu_order": 0,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label"
+}

@@ -1,0 +1,107 @@
+[2026-01-01 06:47:01 : INFO] - Re_Smush_It_Task with attachment ID : 7075, auto created on : January 01, 2026 06:46:59 
+[2026-01-01 06:49:25 : INFO] - Re_Smush_It_Task with attachment ID : 7080, auto created on : January 01, 2026 06:49:23 
+[2026-01-01 06:50:19 : INFO] - Re_Smush_It_Task with attachment ID : 7082, auto created on : January 01, 2026 06:50:16 
+[2026-01-01 06:52:10 : INFO] - A total of 3 tasks of type smush found and will be processed in this iteration 
+[2026-01-01 06:52:10 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2026-01-01 06:52:10 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2026-01-01 06:52:10 : INFO] - Processing task with ID : 49298, and type 'smush' 
+[2026-01-01 06:52:11 : INFO] - Re_Smush_It_Task with attachment ID : 7075, auto created on : January 01, 2026 06:46:59 
+[2026-01-01 06:52:11 : INFO] - File: blog2.png, Compression quality: 60 
+[2026-01-01 06:52:21 : INFO] - Backing up the original image - 2024/08/blog2-updraft-pre-smush-original.png 
+[2026-01-01 06:52:35 : INFO] - Re_Smush_It_Task with attachment ID : 7083, auto created on : January 01, 2026 06:52:32 
+[2026-01-01 06:52:57 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog2.png.The file was compressed from 1.89 MB to 533.52 KB, saving 72.48 percent, using WP-Optimize 
+[2026-01-01 06:52:58 : INFO] - Completed processing task with ID : 49298, and type 'smush' 
+[2026-01-01 06:52:58 : INFO] - Processing task with ID : 49319, and type 'smush' 
+[2026-01-01 06:52:58 : INFO] - Re_Smush_It_Task with attachment ID : 7080, auto created on : January 01, 2026 06:49:23 
+[2026-01-01 06:52:58 : INFO] - File: blog3.png, Compression quality: 60 
+[2026-01-01 06:53:09 : INFO] - Backing up the original image - 2024/08/blog3-updraft-pre-smush-original.png 
+[2026-01-01 06:53:43 : INFO] - Re_Smush_It_Task with attachment ID : 7084, auto created on : January 01, 2026 06:53:39 
+[2026-01-01 06:53:46 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog3.png.The file was compressed from 1.92 MB to 552.91 KB, saving 71.81 percent, using WP-Optimize 
+[2026-01-01 06:53:47 : INFO] - Completed processing task with ID : 49319, and type 'smush' 
+[2026-01-01 06:53:47 : INFO] - Processing task with ID : 49340, and type 'smush' 
+[2026-01-01 06:53:48 : INFO] - Re_Smush_It_Task with attachment ID : 7082, auto created on : January 01, 2026 06:50:16 
+[2026-01-01 06:53:48 : INFO] - File: blog4.png, Compression quality: 60 
+[2026-01-01 06:53:57 : INFO] - Backing up the original image - 2024/08/blog4-updraft-pre-smush-original.png 
+[2026-01-01 06:54:30 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog4.png.The file was compressed from 1.69 MB to 453.15 KB, saving 73.8 percent, using WP-Optimize 
+[2026-01-01 06:54:31 : INFO] - Completed processing task with ID : 49340, and type 'smush' 
+[2026-01-01 06:54:31 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2026-01-01 06:54:31 : INFO] - Successfully processed the queue (smush). 3 tasks were processed out of 3. 
+[2026-01-01 06:54:31 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2026-01-01 06:54:31 : INFO] - Cleaning up tasks of type (smush). A total of 3 tasks will be deleted. 
+[2026-01-01 06:54:36 : INFO] - Re_Smush_It_Task with attachment ID : 7085, auto created on : January 01, 2026 06:54:33 
+[2026-01-01 06:55:29 : INFO] - Re_Smush_It_Task with attachment ID : 7088, auto created on : January 01, 2026 06:55:26 
+[2026-01-01 07:02:11 : INFO] - A total of 4 tasks of type smush found and will be processed in this iteration 
+[2026-01-01 07:02:12 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2026-01-01 07:02:12 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2026-01-01 07:02:12 : INFO] - Processing task with ID : 49359, and type 'smush' 
+[2026-01-01 07:02:12 : INFO] - Re_Smush_It_Task with attachment ID : 7083, auto created on : January 01, 2026 06:52:32 
+[2026-01-01 07:02:12 : INFO] - File: blog5.png, Compression quality: 60 
+[2026-01-01 07:02:26 : INFO] - Backing up the original image - 2024/08/blog5-updraft-pre-smush-original.png 
+[2026-01-01 07:03:02 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog5.png.The file was compressed from 1.87 MB to 543.83 KB, saving 71.53 percent, using WP-Optimize 
+[2026-01-01 07:03:02 : INFO] - Completed processing task with ID : 49359, and type 'smush' 
+[2026-01-01 07:03:03 : INFO] - Processing task with ID : 49369, and type 'smush' 
+[2026-01-01 07:03:03 : INFO] - Re_Smush_It_Task with attachment ID : 7084, auto created on : January 01, 2026 06:53:39 
+[2026-01-01 07:03:03 : INFO] - File: blog6.png, Compression quality: 60 
+[2026-01-01 07:03:17 : INFO] - Backing up the original image - 2024/08/blog6-updraft-pre-smush-original.png 
+[2026-01-01 07:03:53 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog6.png.The file was compressed from 1.93 MB to 568.37 KB, saving 71.27 percent, using WP-Optimize 
+[2026-01-01 07:03:53 : INFO] - Completed processing task with ID : 49369, and type 'smush' 
+[2026-01-01 07:03:53 : INFO] - Processing task with ID : 49379, and type 'smush' 
+[2026-01-01 07:03:54 : INFO] - Re_Smush_It_Task with attachment ID : 7085, auto created on : January 01, 2026 06:54:33 
+[2026-01-01 07:03:54 : INFO] - File: blog7.png, Compression quality: 60 
+[2026-01-01 07:04:03 : INFO] - Backing up the original image - 2024/08/blog7-updraft-pre-smush-original.png 
+[2026-01-01 07:04:43 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog7.png.The file was compressed from 2.10 MB to 770.27 KB, saving 64.17 percent, using WP-Optimize 
+[2026-01-01 07:04:44 : INFO] - Completed processing task with ID : 49379, and type 'smush' 
+[2026-01-01 07:04:44 : INFO] - Processing task with ID : 49389, and type 'smush' 
+[2026-01-01 07:04:45 : INFO] - Re_Smush_It_Task with attachment ID : 7088, auto created on : January 01, 2026 06:55:26 
+[2026-01-01 07:04:45 : INFO] - File: blog8.png, Compression quality: 60 
+[2026-01-01 07:04:53 : INFO] - Backing up the original image - 2024/08/blog8-updraft-pre-smush-original.png 
+[2026-01-01 07:05:30 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2024/08/blog8.png.The file was compressed from 1.80 MB to 559.47 KB, saving 69.66 percent, using WP-Optimize 
+[2026-01-01 07:05:30 : INFO] - Completed processing task with ID : 49389, and type 'smush' 
+[2026-01-01 07:05:30 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2026-01-01 07:05:31 : INFO] - Successfully processed the queue (smush). 4 tasks were processed out of 4. 
+[2026-01-01 07:05:31 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2026-01-01 07:05:31 : INFO] - Cleaning up tasks of type (smush). A total of 4 tasks will be deleted. 
+[2026-01-01 10:27:29 : INFO] - Re_Smush_It_Task with attachment ID : 7142, auto created on : January 01, 2026 10:27:26 
+[2026-01-01 10:27:34 : INFO] - Re_Smush_It_Task with attachment ID : 7143, auto created on : January 01, 2026 10:27:32 
+[2026-01-01 10:27:38 : INFO] - Re_Smush_It_Task with attachment ID : 7144, auto created on : January 01, 2026 10:27:36 
+[2026-01-01 10:32:38 : INFO] - A total of 3 tasks of type smush found and will be processed in this iteration 
+[2026-01-01 10:32:38 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2026-01-01 10:32:38 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2026-01-01 10:32:38 : INFO] - Processing task with ID : 49596, and type 'smush' 
+[2026-01-01 10:32:38 : INFO] - Re_Smush_It_Task with attachment ID : 7142, auto created on : January 01, 2026 10:27:26 
+[2026-01-01 10:32:38 : INFO] - File: 1de5aeba6ab948ce9fa4e2e642085f9168738a77.jpg, Compression quality: 60 
+[2026-01-01 10:32:41 : INFO] - Backing up the original image - 2026/01/1de5aeba6ab948ce9fa4e2e642085f9168738a77-updraft-pre-smush-original.jpg 
+[2026-01-01 10:32:55 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2026/01/1de5aeba6ab948ce9fa4e2e642085f9168738a77.jpg.The file was compressed from 19.29 KB to 15.75 KB, saving 18.35 percent, using WP-Optimize 
+[2026-01-01 10:32:56 : INFO] - Completed processing task with ID : 49596, and type 'smush' 
+[2026-01-01 10:32:56 : INFO] - Processing task with ID : 49597, and type 'smush' 
+[2026-01-01 10:32:56 : INFO] - Re_Smush_It_Task with attachment ID : 7143, auto created on : January 01, 2026 10:27:32 
+[2026-01-01 10:32:56 : INFO] - File: 4fa4289a906b50582f94ef28900ac50fedc2c72f.jpg, Compression quality: 60 
+[2026-01-01 10:32:58 : INFO] - Backing up the original image - 2026/01/4fa4289a906b50582f94ef28900ac50fedc2c72f-updraft-pre-smush-original.jpg 
+[2026-01-01 10:33:13 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2026/01/4fa4289a906b50582f94ef28900ac50fedc2c72f.jpg.The file was compressed from 34.96 KB to 18.92 KB, saving 45.9 percent, using WP-Optimize 
+[2026-01-01 10:33:14 : INFO] - Completed processing task with ID : 49597, and type 'smush' 
+[2026-01-01 10:33:14 : INFO] - Processing task with ID : 49598, and type 'smush' 
+[2026-01-01 10:33:14 : INFO] - Re_Smush_It_Task with attachment ID : 7144, auto created on : January 01, 2026 10:27:36 
+[2026-01-01 10:33:14 : INFO] - File: 8a0e997289293187e9c89c44d36f844ed846b02e.jpg, Compression quality: 60 
+[2026-01-01 10:33:16 : INFO] - Backing up the original image - 2026/01/8a0e997289293187e9c89c44d36f844ed846b02e-updraft-pre-smush-original.jpg 
+[2026-01-01 10:33:32 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2026/01/8a0e997289293187e9c89c44d36f844ed846b02e.jpg.The file was compressed from 45.28 KB to 24.45 KB, saving 45.99 percent, using WP-Optimize 
+[2026-01-01 10:33:32 : INFO] - Completed processing task with ID : 49598, and type 'smush' 
+[2026-01-01 10:33:32 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2026-01-01 10:33:33 : INFO] - Successfully processed the queue (smush). 3 tasks were processed out of 3. 
+[2026-01-01 10:33:33 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2026-01-01 10:33:33 : INFO] - Cleaning up tasks of type (smush). A total of 3 tasks will be deleted. 
+[2026-01-01 12:10:33 : INFO] - Re_Smush_It_Task with attachment ID : 7198, auto created on : January 01, 2026 12:10:31 
+[2026-01-01 12:48:16 : INFO] - A total of 1 tasks of type smush found and will be processed in this iteration 
+[2026-01-01 12:48:16 : DEBUG] - Lock option (updraft_lock_smush, wp_options) was created in the database 
+[2026-01-01 12:48:16 : INFO] - Lock (updraft_lock_smush, wp_options) acquired after initialising the database 
+[2026-01-01 12:48:16 : INFO] - Processing task with ID : 49782, and type 'smush' 
+[2026-01-01 12:48:17 : INFO] - Re_Smush_It_Task with attachment ID : 7198, auto created on : January 01, 2026 12:10:31 
+[2026-01-01 12:48:17 : INFO] - File: Challenge-scaled.jpg, Compression quality: 60 
+[2026-01-01 12:48:31 : INFO] - Backing up the original image - 2026/01/Challenge-scaled-updraft-pre-smush-original.jpg 
+[2026-01-01 12:48:46 : INFO] - Task with ID 49782 and type (smush) failed with error code invalid_response - The compression apparently succeeded, but WP-Optimize could not retrieve the compressed image from the remote server. 
+[2026-01-01 12:48:46 : INFO] - data: {"src":"http:\/\/hel2.static.resmush.it\/895ccc799ce0e2b1b84c89c4199ba18c\/_src_Challenge-1024x1024.jpg","dest":"http:\/\/hel2.static.resmush.it\/895ccc799ce0e2b1b84c89c4199ba18c\/Challenge-1024x1024.jpg","src_size":308931,"dest_size":113825,"percent":63,"output":"json","expires":"Thu, 01 Jan 2026 13:53:36 +0100","generator":"reSmush.it rev.3.0.11.20240125"} 
+[2026-01-01 12:49:27 : INFO] - Successfully optimized the image - /var/www/html/shengitech/wp-content/uploads/2026/01/Challenge-scaled.jpg.The file was compressed from 1.32 MB to 563.98 KB, saving 58.31 percent, using WP-Optimize 
+[2026-01-01 12:49:27 : INFO] - Completed processing task with ID : 49782, and type 'smush' 
+[2026-01-01 12:49:27 : INFO] - Lock option (updraft_lock_smush, wp_options) released 
+[2026-01-01 12:49:27 : INFO] - Successfully processed the queue (smush). 1 tasks were processed out of 1. 
+[2026-01-01 12:49:28 : INFO] - Lock option (updraft_lock_smush, wp_options) was deleted from the database 
+[2026-01-01 12:49:28 : INFO] - Cleaning up tasks of type (smush). A total of 1 tasks will be deleted. 

@@ -1,0 +1,26 @@
+{
+  "key": "group_header_settings",
+  "title": "Header Settings",
+  "fields": [
+    {
+      "key": "field_header_cta_url",
+      "label": "Header CTA Button URL",
+      "name": "header_cta_url",
+      "type": "link"
+    }
+  ],
+  "location": [
+    [
+      {
+        "param": "options_page",
+        "operator": "==",
+        "value": "footer-settings"
+      }
+    ]
+  ],
+  "menu_order": 1,
+  "position": "normal",
+  "style": "default",
+  "label_placement": "top",
+  "instruction_placement": "label"
+}
